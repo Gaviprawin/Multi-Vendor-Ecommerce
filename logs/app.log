@@ -1,0 +1,32 @@
+2026-06-11 12:07:49,943 - APPLICATION STARTED
+2026-06-11 12:07:52,284 - APPLICATION STARTED
+2026-06-11 12:22:42,611 - User Login: admin@test.com
+2026-06-11 12:23:10,218 - User Login: admin@test.com
+2026-06-11 12:26:03,434 - User Login: vendor@test.com
+2026-06-11 12:26:27,095 - User Login: vendor@test.com
+2026-06-11 12:28:27,979 - Product Created: iPhone 15
+2026-06-11 12:28:39,577 - Product Created: Samsung S24
+2026-06-11 12:28:51,031 - Product Created: Nike Shoes
+2026-06-11 12:49:26,438 - User Login: customer@test.com
+2026-06-11 12:49:53,378 - User Login: customer@test.com
+2026-06-11 12:50:57,988 - Order Created: 1
+2026-06-12 09:48:24,249 - User Login: admin@test.com
+2026-06-12 09:49:16,280 - User Login: admin@test.com
+2026-06-12 09:53:12,739 - User Login: vendor@test.com
+2026-06-12 09:53:45,714 - User Login: vendor@test.com
+2026-06-12 09:59:35,542 - Product Created: One Plus 13
+2026-06-12 10:03:31,394 - User Login: customer@test.com
+2026-06-12 10:04:02,773 - User Login: customer@test.com
+2026-06-12 10:05:42,781 - Order Created: 2
+2026-06-12 10:12:01,629 - User Login: admin@test.com
+2026-06-12 10:12:31,922 - User Login: admin@test.com
+2026-06-12 14:42:44,867 - User Login: admin@test.com
+2026-06-12 14:43:19,505 - User Login: admin@test.com
+2026-06-12 14:45:33,715 - User Login: vendor@test.com
+2026-06-12 14:46:01,060 - User Login: vendor@test.com
+2026-06-12 14:48:28,816 - Product Created: Oppo
+2026-06-12 14:50:59,919 - User Login: customer@test.com
+2026-06-12 14:51:26,406 - User Login: customer@test.com
+2026-06-12 14:52:14,027 - Order Created: 3
+2026-06-12 14:56:03,464 - User Login: admin@test.com
+2026-06-12 14:56:38,901 - User Login: admin@test.com
